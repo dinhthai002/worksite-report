@@ -3,7 +3,7 @@
 # runtime: production dependencies and compiled output only, running as a non-root user
 # The same image serves the `migrate` and `api` services in docker-compose.yml.
 
-FROM node:22.23.4-bookworm-slim AS base
+FROM node:22.23.5-bookworm-slim AS base
 # Prisma's query engine needs OpenSSL.
 RUN apt-get update \
   && apt-get install -y --no-install-recommends openssl \
